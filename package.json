@@ -1,0 +1,10 @@
+{
+  "name": "styleflow-pwa-monorepo",
+  "version": "1.0.0",
+  "description": "Повноцінний проєкт StyleFlow PWA (MERN + OWASP Security + LiqPay HMAC)",
+  "scripts": {
+    "install-all": "cd server && npm install",
+    "start": "cd server && node src/server.js",
+    "dev": "cd server && npm run dev"
+  }
+}

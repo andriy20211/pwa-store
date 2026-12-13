@@ -1,0 +1,14 @@
+# Залежності (ігноруємо в усіх підпапках: client, server, корінь)
+node_modules/
+**/node_modules/
+
+# Змінні оточення з паролями та ключами
+.env
+.env.*
+!.env.example
+
+# Збірки та кеш
+dist/
+build/
+.DS_Store
+*.log
